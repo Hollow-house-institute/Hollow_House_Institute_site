@@ -1,3 +1,5 @@
+> Part of Hollow House Institute governance infrastructure. Start at the front door: https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer — this repo's one job: public website source. How humans get back control of AI: https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer/blob/main/HOW_TO_GET_CONTROL_OF_AI.md
+
 # Hollow House Institute Website
 
 **Repository:** [Hollow_House_Institute-site](https://github.com/hhidatasettechs-oss/Hollow_House_Institute_site  
